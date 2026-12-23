@@ -1,7 +1,7 @@
 # kkings — kings in functional digraphs
 
 Code, tests and benchmarks for the paper
-**_Detecting Kings in Functional Digraphs in Linear Time_** by **Clinton Oluranran Kayoh**.
+**_Detecting Kings in Functional Digraphs in Linear Time_** by **Clinton Oluranran Kayoh and Ifeanyi Jeff Ugbene**.
 
 Every table and figure in the paper can be regenerated from this repository.
 
@@ -116,7 +116,7 @@ If you use this code, please cite the paper:
 
 ```bibtex
 @misc{kayoh2026kings,
-  author = {Clinton Oluranran Kayoh},
+  author = {Clinton O. Kayoh and Ifeanyi J. Ugbene},
   title  = {Detecting Kings in Functional Digraphs in Linear Time},
   year   = {2026}
 }
